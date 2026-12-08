@@ -9,6 +9,9 @@ sse-starlette==2.1.0
 
 # Celery & Task Queue
 celery[redis]==5.3.6
+# kombu는 celery가 범위로만 요구해서 핀이 없으면 최신으로 뜬다.
+# 5.7.0부터 redis-py>=6.1.0을 요구해 아래 redis 핀과 충돌(VersionMismatch)하므로 함께 고정한다.
+kombu==5.3.7
 redis==5.0.1
 
 # PDF Processing
